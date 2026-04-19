@@ -1,0 +1,6 @@
+@DualAuthForNextJs_HostAddress = http://localhost:5118
+
+GET {{DualAuthForNextJs_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
